@@ -1,10 +1,11 @@
 <div align="center">
 
-# TrustStream — C2PA Adversarial Security Research
+# manifest-breach — C2PA Adversarial Security Research
 
 **Adversarial evaluation of the C2PA content provenance standard with a forensic cross-validation protocol**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-manifest--breach-black?logo=github)](https://github.com/nahidhossain143/manifest-breach)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 [![Node](https://img.shields.io/badge/Node-18%2B-green)](https://nodejs.org/)
 [![Rust](https://img.shields.io/badge/Rust-stable-orange)](https://www.rust-lang.org/)
@@ -16,7 +17,7 @@
 
 ## Overview
 
-**TrustStream** is an adversarial security research project targeting the [C2PA (Coalition for Content Provenance and Authenticity)](https://c2pa.org/) standard — specifically the `truststream.chain_hash` assertion.
+**manifest-breach** is an adversarial security research project targeting the [C2PA (Coalition for Content Provenance and Authenticity)](https://c2pa.org/) standard — specifically the `truststream.chain_hash` assertion.
 
 C2PA provides cryptographic provenance tracking for media (images, video). This project asks:
 
@@ -148,8 +149,8 @@ truststream/
 ### 1. Clone and install Node dependencies
 
 ```bash
-git clone https://github.com/nahidhossain143/truststream.git
-cd truststream
+git clone https://github.com/nahidhossain143/manifest-breach.git
+cd manifest-breach
 npm install
 ```
 
