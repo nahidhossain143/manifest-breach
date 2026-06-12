@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Rust
+target/
+Cargo.lock
+
+# Corpus & adversarial media (large files — store on Kaggle/external)
+corpus/originals/
+corpus/adversarial/
+
+# Results (regenerable — track only committed summary tables)
+results/*.csv
+
+# Paper build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo

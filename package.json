@@ -1,0 +1,20 @@
+{
+  "name": "truststream-attacks",
+  "version": "1.0.0",
+  "description": "C2PA adversarial attack scripts for the TrustStream research project",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate_c2pa.js",
+    "attack-d-chain": "node attacks/attack_d/build_chain.js",
+    "attack-d-omit": "node attacks/attack_d/omit_step.js",
+    "attack-d-rehash": "node attacks/attack_d/recompute_hash.js",
+    "attack-b-forge": "node attacks/attack_b/forge_manifest.js",
+    "attack-c-splice": "node attacks/attack_c/detach_manifest.js"
+  },
+  "dependencies": {
+    "c2pa-node": "^0.5.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.44.0"
+  }
+}

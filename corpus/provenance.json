@@ -1,0 +1,16 @@
+# Corpus Provenance Manifest
+# Add one entry per file in corpus/originals/v1/
+
+# Format for each entry:
+# {
+#   "filename": "example.jpg",
+#   "source": "camera | ai_generated | synthetic",
+#   "device": "Manufacturer Model",             # if camera RAW
+#   "ai_tool": "Adobe Firefly | DALL-E | ...",  # if AI-generated
+#   "c2pa_embedded": true | false,
+#   "acquisition_date": "YYYY-MM-DD",
+#   "notes": "free-text"
+# }
+
+[
+]

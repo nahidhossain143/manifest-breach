@@ -1,0 +1,11 @@
+pillow>=10.0.0
+opencv-python>=4.9.0
+piexif>=1.1.3
+scipy>=1.13.0
+numpy>=1.26.0
+python-magic>=0.4.27
+ffprobe-python>=0.5
+playwright>=1.44.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
